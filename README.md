@@ -25,9 +25,9 @@
 ## 📈 Stats
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=yerroong&theme=tokyonight&hide_border=true&border_radius=10&ring=9B59B6&fire=9B59B6&sideNums=ffffff&currStreakNum=9B59B6&sideLabels=ffffff&currStreakLabel=ffffff" alt="GitHub Streak" />
-  <br />
+  <br /><br />
   <a href="https://programmers.co.kr/" target="_blank">
-    <img src="https://mazassumnida.wtf/api/v2/generate_badge?username=yerroong" alt="Programmers Stats" />
+    <img src="https://img.shields.io/badge/Programmers-yerroong-9B59B6?style=for-the-badge&logo=python&logoColor=white" alt="Programmers" />
   </a>
 </div>
 <br/>
